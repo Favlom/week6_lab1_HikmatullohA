@@ -6,16 +6,12 @@ int getTriangularNumber(int n) {
 }
 
 int main() {
-    const int TOTAL_NUMBERS = 75;
-    const int NUMBERS_PER_LINE = 5;
-    
-    cout << "First " << TOTAL_NUMBERS << " Triangular Numbers:\n";
-    cout << "=====================================\n";
-    
-    for (int i = 1; i <= TOTAL_NUMBERS; i++) {
-        cout << getTriangularNumber(i) << "    ";
-        
-        if (i % NUMBERS_PER_LINE == 0) {
+    cout << "First 75 Triangular Numbers:\n";
+
+    for (int i = 1; i <= 75; i++) {
+        cout << getTriangularNumber(i) << "\t";
+
+        if (i % 5 == 0) {
             cout << "\n";
         }
     }
