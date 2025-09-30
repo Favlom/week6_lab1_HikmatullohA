@@ -15,4 +15,5 @@ add_executable(week6_lab1_HikmatullohA main.cpp
         problem9.cpp
         problem10.cpp
         problem11.cpp
-        problem12.cpp)
+        problem12.cpp
+)

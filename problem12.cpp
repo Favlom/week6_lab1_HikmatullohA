@@ -5,6 +5,7 @@ int cubeOfDigits(int number) {
     int sum = 0;
     int temp = number;
 
+
     cout << "Calculation: ";
     while (temp != 0) {
         int digit = temp % 10;
