@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+void swapNumbers(int &a, int &b) {
+    a = a + b;
+    b = a - b;
+    a = a - b;
+}
+
+int main() {
+    int x, y;
+
+    cout << "Enter two integers: ";
+    cin >> x >> y;
+
+    cout << "Before swapping: x = " << x << ", y = " << y << endl;
+
+    swapNumbers(x, y);
+
+    cout << "After swapping: x = " << x << ", y = " << y << endl;
+
+    return 0;
+}
